@@ -3,7 +3,7 @@
 I build fast, secure websites and practical AI integrations for small businesses.
 
 🌐 **[angusgee.dev](https://angusgee.dev)**: services, pricing and live work<br>
-🔐 Security researcher with 44 CVEs 
+🔐 Security researcher with 44 CVEs<br>
 📍 Malta
 
 ### How I Work
